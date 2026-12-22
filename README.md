@@ -1,7 +1,7 @@
-<picture>
+<p><picture>
   <source media="(max-width: 600px)" srcset="assets/banner-hp.svg">
   <img src="assets/banner.svg" width="100%" alt="Daffa Harahap, web developer. TypeScript, React, Next.js, Flutter.">
-</picture>
+</picture></p>
 
 <p>Mahasiswa Informatika. Beberapa proyek yang pernah kukerjakan:</p>
 
